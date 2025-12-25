@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Apprenticeship Study Guide</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+    }
+    h2 {
+        background: #2c3e50;
+        color: white;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    .question {
+        background: white;
+        margin: 10px 0;
+        padding: 15px;
+        border-radius: 5px;
+        cursor: pointer;
+        border-left: 5px solid #3498db;
+    }
+    .question strong {
+        display: block;
+    }
+    .answer {
+        display: none;
+        margin-top: 10px;
+        color: #2c3e50;
+        font-weight: bold;
+    }
+    .question:hover {
+        background: #eef3f7;
+    }
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        color: #777;
+        font-size: 14px;
+    }
+</style>
+
+<script>
+    function toggleAnswer(id) {
+        const ans = document.getElementById(id);
+        ans.style.display = ans.style.display === "none" ? "block" : "none";
+    }
+</script>
+</head>
+
+<body>
+
+<h1>Apprenticeship Study Guide</h1>
+
+<h2>Lesson Preparation & Study Habits</h2>
+
+<div class="question" onclick="toggleAnswer('a1')">
+    <strong>Apprentices should NOT have the reference open when answering lesson questions.</strong>
+    <div class="answer" id="a1">Answer: True</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a2')">
+    <strong>Which of the following items should be read first on every lesson?</strong>
+    <div class="answer" id="a2">Answer: b. Introductory Information</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a3')">
+    <strong>Which of the following represents the best method of answering the lesson questions?</strong>
+    <div class="answer" id="a3">Answer: c. Read and study the reference material, then attempt to answer the lesson questions.</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a8')">
+    <strong>A student should read the lesson questions BEFORE reading the lesson reference material.</strong>
+    <div class="answer" id="a8">Answer: True</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a12')">
+    <strong>It is important to read and review the introductory statement and the reference in each lesson.</strong>
+    <div class="answer" id="a12">Answer: True</div>
+</div>
+
+<h2>Classroom & Homework Expectations</h2>
+
+<div class="question" onclick="toggleAnswer('a4')">
+    <strong>Students should come to class with assigned homework complete and be prepared to participate.</strong>
+    <div class="answer" id="a4">Answer: True</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a10')">
+    <strong>What is going to happen when a student comes to class with the lessons prepared?</strong>
+    <div class="answer" id="a10">Answer: d. Instructor-led discussion explaining key points and trouble spots.</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a11')">
+    <strong>What happens if an apprentice does not meet the standards set by the committee?</strong>
+    <div class="answer" id="a11">Answer: a. This apprentice could be dropped from the program.</div>
+</div>
+
+<h2>Tests & Performance</h2>
+
+<div class="question" onclick="toggleAnswer('a5')">
+    <strong>Tests are graded according to a simple percentage.</strong>
+    <div class="answer" id="a5">Answer: True</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a9')">
+    <strong>A student will NOT learn enough by only looking up answers and writing them down.</strong>
+    <div class="answer" id="a9">Answer: True</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a16')">
+    <strong>Besides asking questions in class, what can prevent tests from being too difficult?</strong>
+    <div class="answer" id="a16">Answer: b. Study and learn one lesson at a time.</div>
+</div>
+
+<h2>Seeking Help & Program Expectations</h2>
+
+<div class="question" onclick="toggleAnswer('a6')">
+    <strong>If an apprentice feels the program is too hard and won’t commit or ask for help, what should they do?</strong>
+    <div class="answer" id="a6">Answer: d. Resign from the program.</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a7')">
+    <strong>What is the best option for an apprentice with poor math skills?</strong>
+    <div class="answer" id="a7">Answer: d. Take the electrical training ALLIANCE online math course.</div>
+</div>
+
+<h2>Effective Study Techniques</h2>
+
+<div class="question" onclick="toggleAnswer('a13')">
+    <strong>What is the suggested method of study after reading each paragraph?</strong>
+    <div class="answer" id="a13">Answer: d. Think about what you just read.</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a14')">
+    <strong>Why is underlining rules, formulas, and important statements a good practice?</strong>
+    <div class="answer" id="a14">Answer: a. It creates a stronger impression.</div>
+</div>
+
+<div class="question" onclick="toggleAnswer('a15')">
+    <strong>When an apprentice studies the ___, they better understand lesson expectations.</strong>
+    <div class="answer" id="a15">Answer: b. Learning Objectives</div>
+</div>
+
+<footer>
+    Click any question to reveal or hide the answer.<br>
+    Interactive Study Guide – Offline Ready
+</footer>
+
+</body>
+</html>
